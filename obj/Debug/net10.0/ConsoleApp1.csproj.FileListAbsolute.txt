@@ -1,0 +1,14 @@
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.deps.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.runtimeconfig.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.AssemblyInfoInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.AssemblyInfo.cs
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.csproj.CoreCompileInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/refint/ConsoleApp1.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.genruntimeconfig.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/ConsoleApp1/obj/Debug/net10.0/ref/ConsoleApp1.dll
