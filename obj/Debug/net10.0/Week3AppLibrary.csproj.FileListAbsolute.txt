@@ -1,0 +1,15 @@
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/bin/Debug/net10.0/Week3AppLibrary
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/bin/Debug/net10.0/Week3AppLibrary.deps.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/bin/Debug/net10.0/Week3AppLibrary.runtimeconfig.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/bin/Debug/net10.0/Week3AppLibrary.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/bin/Debug/net10.0/Week3AppLibrary.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.AssemblyInfoInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.AssemblyInfo.cs
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.csproj.CoreCompileInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.sourcelink.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/refint/Week3AppLibrary.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/Week3AppLibrary.genruntimeconfig.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/Assignment/Prg320-assignments/Prg320-assignments/Week3AppLibrary/obj/Debug/net10.0/ref/Week3AppLibrary.dll
