@@ -1,0 +1,14 @@
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/bin/Debug/net9.0/Week3Library
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/bin/Debug/net9.0/Week3Library.deps.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/bin/Debug/net9.0/Week3Library.runtimeconfig.json
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/bin/Debug/net9.0/Week3Library.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/bin/Debug/net9.0/Week3Library.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.AssemblyInfoInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.AssemblyInfo.cs
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.csproj.CoreCompileInputs.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/refint/Week3Library.dll
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.pdb
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/Week3Library.genruntimeconfig.cache
+/Users/anantakhanal/Documents/Documents__ Ananta Khanal/PRG_320/wk4/week_4/obj/Debug/net9.0/ref/Week3Library.dll
